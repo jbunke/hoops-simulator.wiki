@@ -16,7 +16,7 @@ stats[9] // Proneness to injury (0 - 4)
 stats[10] // Foul tendency (0 - 4)
 ```
 
-Players can be constructed with their stats explicitly, and for existing NBA players can be statically constructed with their representative stats.
+Players can be constructed with their stats explicitly, and existing NBA players represented in the codebase can be constructed with their representative stats using their actual seasonal statistics.
 
 ### 1.1 Overall Rating
 Players have an `int overall` field (0 - 99) that reflects their overall quality. `overall` is dependent on `stats` and the `Position position` enumeration field. Different `stats` components have different weightings for different positions. For example, the overall rating of a point guard (`position := Position.POINT_GUARD`) is more affected by the shooting stat than the overall rating of a center (`position := Position.CENTER`) is. The opposite is true for blocking.
