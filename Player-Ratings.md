@@ -66,3 +66,4 @@ For now, clutch is set to 70 as it is intangible and incalculable without lookin
 | 1992-93 | 28  | CHI | NBA | SG  | 80 | 80 | 38.8 | 11.8 | 22.7 | .519 | 0.3 | 1.3 | .270 | 11.5 | 21.5 | .533 | .526 | 6.1 | 7.4 | .832 | 1.1 | 5.3 | 6.4 | 6.1 | 2.3 | 0.9 | 2.5 | 2.5 | 30.1 |
 
 `stats := {81, 88, 99, 95, 95, 70, 89, 75, 99}`
+`overall := 92`
